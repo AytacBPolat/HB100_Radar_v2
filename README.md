@@ -56,4 +56,4 @@ Uygulama kodu `Core/Src/app.c` dosyasındadır.
 
 ## İletişim
 
--aytacbaran01@hotmail.com
+- aytacbaran01@hotmail.com
