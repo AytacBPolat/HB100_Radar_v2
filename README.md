@@ -54,6 +54,6 @@ Uygulama kodu `Core/Src/app.c` dosyasındadır.
 - Yükselteçteki geri besleme kondansatörleri yüksek frekansları zayıflatır, devre düşük hızlar (el hareketi gibi) için uygundur.
 - Sensöre doğru veya sensörden uzağa olan hareket ölçülür. Açılı harekette okunan hız gerçek hızdan düşük olur.
 
-##İletişim
+## İletişim
 
 -aytacbaran01@hotmail.com
