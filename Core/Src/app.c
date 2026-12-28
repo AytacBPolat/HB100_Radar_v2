@@ -84,7 +84,7 @@ extern TIM_HandleTypeDef htim3;
 #define ESIK_PP     200       /* bundan kucuk sinyal gurultu sayilir */
 
 static uint16_t tampon[2 * N];
-static volatile const uint16_t *hazir = 0;
+static  const uint16_t *volatile hazir = 0;
 
 void HAL_ADC_ConvHalfCpltCallback(ADC_HandleTypeDef *h) { hazir = &tampon[0]; }
 void HAL_ADC_ConvCpltCallback(ADC_HandleTypeDef *h)     { hazir = &tampon[N]; }
